@@ -1,0 +1,43 @@
+# Archivos y carpetas comunes a ignorar en proyectos de desarrollo
+# Node
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Entornos virtuales de Python
+venv/
+.env/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Archivos de entorno
+.env
+.env.*
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Salidas de compilación
+/dist
+/build
+*.log
+
+# Archivos de Docker
+*.pid
+
+# Archivos de configuración de usuario de VSCode
+.vscode/
+
+# Archivos de cobertura de pruebas
+coverage/
+*.cover
+*.pyc
+
+# Otros
+*.swp
+*.swo
+.idea/
+*.iml
